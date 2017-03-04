@@ -1,4 +1,4 @@
-![Preparing to Enter Hyperspace](https://cl.ly/jPr7/20130115-hiperurugras-reszlet-a-jedi-visszater3.jpg)
+Hyperdrive is an opinionated micro-framework for writing Hypermedia APIs in Go.
 
 ---
 
@@ -11,6 +11,7 @@
   - [Suggest Features](https://github.com/hyperdriven/hyperdrive/issues/new?labels=enhancement)
 - [Docs](http://godoc.org/github.com/hyperdriven/hyperdrive)
 - [Builds](http://travis-ci.org/hyperdriven/hyperdrive)
+- [Examples](https://github.com/hyperdriven/hyperdrive-examples)
 
 ---
 
@@ -18,3 +19,7 @@
 
 - [[Hypermedia Resources]]
 - [[Go Resources]]
+
+---
+
+![Preparing to Enter Hyperspace](https://cl.ly/jPr7/20130115-hiperurugras-reszlet-a-jedi-visszater3.jpg)
