@@ -1,0 +1,20 @@
+![Preparing to Enter Hyperspace](https://cl.ly/jPr7/20130115-hiperurugras-reszlet-a-jedi-visszater3.jpg)
+
+---
+
+## Project Links
+
+- [Roadmap](https://github.com/hyperdriven/hyperdrive/projects/1)
+- [Milestones](https://github.com/hyperdriven/hyperdrive/milestones)
+- [Tickets](https://github.com/hyperdriven/hyperdrive/issues)
+  - [Report Bugs](https://github.com/hyperdriven/hyperdrive/issues/new?labels=bug)
+  - [Suggest Features](https://github.com/hyperdriven/hyperdrive/issues/new?labels=enhancement)
+- [Docs](http://godoc.org/github.com/hyperdriven/hyperdrive)
+- [Builds](http://travis-ci.org/hyperdriven/hyperdrive)
+
+---
+
+## Further Reading
+
+- [[Hypermedia Resources]]
+- [[Go Resources]]
