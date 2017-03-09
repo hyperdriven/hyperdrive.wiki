@@ -10,6 +10,7 @@ Hyperdrive is an opinionated micro-framework for writing Hypermedia APIs in Go.
   - [Report Bugs](https://github.com/hyperdriven/hyperdrive/issues/new?labels=bug)
   - [Suggest Features](https://github.com/hyperdriven/hyperdrive/issues/new?labels=enhancement)
 - [Docs](http://godoc.org/github.com/hyperdriven/hyperdrive)
+- [Releases](https://github.com/hyperdriven/hyperdrive/releases)
 - [Builds](http://travis-ci.org/hyperdriven/hyperdrive)
 - [Change Log](https://github.com/hyperdriven/hyperdrive/blob/master/CHANGELOG.md)
 - [Examples](https://github.com/hyperdriven/hyperdrive-examples)
