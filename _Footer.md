@@ -1,1 +1,1 @@
-[Hyperdrive Releases](https://github.com/hyperdriven/hyperdrive/releases) ● [Report Bugs](https://github.com/hyperdriven/hyperdrive/issues/new?labels=bug)  ● [Suggest Features](https://github.com/hyperdriven/hyperdrive/issues/new?labels=enhancement)
+<div style="text-align: justify;">[Hyperdrive Releases](https://github.com/hyperdriven/hyperdrive/releases) ● [Report Bugs](https://github.com/hyperdriven/hyperdrive/issues/new?labels=bug)  ● [Suggest Features](https://github.com/hyperdriven/hyperdrive/issues/new?labels=enhancement)</div>
