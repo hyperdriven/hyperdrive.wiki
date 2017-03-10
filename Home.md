@@ -20,6 +20,7 @@ Hyperdrive is an opinionated micro-framework for writing Hypermedia APIs in Go.
 ## Further Reading
 
 - [[Hypermedia Resources]]
+- [[HTTP Resources]]
 - [[Go Resources]]
 
 ---
